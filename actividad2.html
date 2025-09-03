@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>actividad2</title>
+</head>
+
+<body>
+    <!--Actividad 2: Formulario de Reserva
+Un hotel necesita un formulario para reservas. Debe incluir:
+
+	Fecha de llegada
+	Fecha de salida
+	Número de huéspedes
+	Tipo de habitación (Individual, Doble, Suite)
+	Comentarios especiales (dietas, necesidades de accesibilidad Formulario de Reserva)
+-->
+    <h1>Formulario de reserva</h1>
+
+
+    <form action="" method="post">
+        <fieldset>
+            <legend>Datos personales</legend>
+            <div>
+                <label for="nombre">Nombre</label>
+                <input type="text" name="nombre" id="nombre" required>
+                <label for="apellido">Apellido</label>
+                <input type="text" name="apellido" id="apellido" required>
+
+
+            </div>
+            <div>
+                <label for="email">e-mail</label>
+                <input type="email" name="email" id="email">
+            </div>
+        </fieldset>
+        <fieldset>
+            <legend>Datos de reserva</legend>
+            <div>
+                <label for="fecha de llegada">Fecha de llegada</label>
+                <input type="date" name="fecha de llegada" id="fecha de llegada">
+            </div>
+
+            <div>
+                <label for="fecha de salida">Fecha de salida</label>
+                <input type="date" name="fecha de salida" id="fecha de salida">
+            </div>
+
+            <div>
+                <label for="huespedes">Ingrese cantidad de huespedes</label>
+                <input type="number" name="huespedes" id="huespedes" min="1" max="10">
+            </div>
+            <label for="habitacion">Tipo de habitacion</label>
+            <select name="habitacion" id="habitacion">
+                <option value="">Seleccionar habitacion</option>
+                <option value="individual">Individual</option>
+                <option value="doble">Doble</option>
+                <option value="suite">Suite</option>
+            </select>
+            <div>
+                <label for="comentario">Comentarios especiales</label>
+                <textarea name="comentario" id="comentario" cols="20" rows="5"></textarea>
+            </div>
+            
+
+
+
+
+
+
+
+        </fieldset>
+
+        <input type="submit" value="guardar y enviar">
+    </form>
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>

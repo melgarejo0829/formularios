@@ -18,7 +18,7 @@
     <input type="text" name="nombre" id="nombre">
 
     <label for="apellido">ingrese su apellido</label>
-    <input type="text" name="apellido" id="apellido">
+    <input type="text" name="apellido"id="apellido">
 
     <label for="e-mail">ingrese su e-mail</label>
     <input type="email" name="e-mail" id="e-mail">
@@ -28,9 +28,65 @@
 
     <label for="edad">ingrese su edad </label>
     <input type="number" name="edad" id="edad" min="0" max="120">
-     
+
     <label for="nacimiento">ingrese su fecha de nacimiento</label>
     <input type="date" name="nacimiento" id="nacimiento">
+
+    <label for="comida">comida asado </label>
+    <input type="radio" name="comida" id="comida" value="asado">
+
+    <label for="comida1">comida pizza </label>
+    <input type="radio" name="comida" id="comida1" value="pizza">
+    <!--value significa valor-->
+
+    <label for="comida2">comida canelones</label>
+    <input type="radio" name="comida" id="comida2" value="canelones">
+
+    <label for="deporte1">patin</label>
+    <input type="checkbox" name="deporte1" id="deporte1" value="patin">
+ <!--checkbox me permite que el usuario seleccione una, ninguna o todas las opciones-->
+    <label for="deporte2">futbol</label>
+    <input type="checkbox" name="deporte2" id="deporte2" value="futbol">
+   
+ <!--paleta de colores-->
+    <label for="color">paleta de colores</label>
+    <input type="color" name="color" id="color" value="#0000ff">
+   
+
+    <!--subir archivos-->
+
+    <label for="archivo">subir su archivo</label>
+    <input type="file" name="archivo" id="archivo" value="">
+
+    <h3>selector de una lista desplegable</h3>
+    <p>me permite elegir un elemento en una lista de opciones</p>
+
+    <label for="cursos">cursos del cet 30</label>
+    <select name="cursos" id="cursos">
+        <option value="">selccione una opcion</option>
+        <option value="primero">primero</option>
+        <option value="segundo">segundo</option>
+        <option value="tercero">tercero</option>
+
+    </select>
+
+    <h3>texto de multiples lineas</h3>
+    <p>sirve para escribir mucho texto organizado en filas y columnas se 
+        utilizan los atributos cols y rows para definir
+        filas y columnas respectivamente utilizando valores enteros</p>
+    <label for="comentario">escribir un comentario</label>
+    <textarea name="comentario" id="comentario" cols="20" rows="5"></textarea>
+
+   <h3>envio del formulaario</h3>
+   <input type="submit" name="enviar">
+
+
+
+
+
+
+
+
 
 
 

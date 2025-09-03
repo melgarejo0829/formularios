@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formularo demo</title>
+</head>
+
+<body>
+    <h1>formulario demo</h1>
+    <h2>solicitando gustos a un cliente</h2>
+    <!--para organizar el formulario utilizaremos etiquetas fieldset, legend y div. todo el formulario DEBE IR dentro de la etiqueta form-->
+
+    <form action="" method="post">
+        <fieldset>
+            <legend>datos personales</legend>
+            <div><label for="nombre">nombre</label>
+                <input type="text" name="nombre" id="nombre" required>
+                <label for="apellido">apellido</label>
+                <input type="text" name="apellido" id="apellido" required>
+                <!--requiered hace el campo obligarorio-->
+
+            </div>
+            <div>
+                <label for="email">e-mail</label>
+                <input type="email" name="email" id="email">
+            </div>
+        </fieldset>
+        <fieldset>
+            <legend>gustos</legend>
+            <label for="gustos">seleccionar un gusto</label>
+            <select name="gustos" id="gustos">
+                <option value="">seleccionar un gusto</option>
+                <option value="musica">musica</option>
+                <option value="cine">cine</option>
+                <option value="deportes">deportes</option>
+            </select>
+        </fieldset>
+
+        <input type="submit" value="guardar">
+    </form>
+
+    <div>
+        <input type="text" name="colegio" id="colegio" placeholder="ingrese colegio">
+        <!--placeholder ubica un mensaje dentro de un input. 
+        el mensaje es una instruccion para el usuario.
+         se ve en un tono gris y al completar la entrada el valor de placeholder desaparece-->
+    </div>
+
+
+
+
+
+
+
+
+</body>
+
+</html>
